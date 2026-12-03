@@ -1,0 +1,2482 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 基礎 SEO Meta Tags -->
+  <title>邁向後量子密碼的立即行動 | NSA 網路安全建議互動報表 (PP-26-4956)</title>
+  <meta name="description" content="美國國家安全局 (NSA) 2026 年 12 月 1.0 版網路安全建議報告 (PP-26-4956) 繁體中文互動式文件，提供六大立即行動清單、即時 PQC 轉型儀表板、TLS 1.3 信任鏈流向圖與 CNSA 2.0 / 1.0 演算法合規診斷。">
+  <meta name="keywords" content="後量子密碼, PQC, NSA, CNSA 2.0, CNSA 1.0, TLS 1.3, ML-KEM-1024, ML-DSA-87, PP-26-4956, 網路安全建議, 第 14412 號行政命令">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0066FF">
+  <link rel="canonical" href="https://nsa-pqc-migration-tracker.gh.miniasp.com/">
+
+  <!-- Facebook OpenGraph Meta Tags -->
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="NSA PQC 行動指南互動報表">
+  <meta property="og:title" content="邁向後量子密碼的立即行動 | NSA 網路安全建議互動報表 (PP-26-4956)">
+  <meta property="og:description" content="依第 14412 號行政命令加速後量子密碼學 (PQC) 轉型：完整收錄 NSA 六大立即行動互動檢查清單、即時進度儀表板、TLS 1.3 信任鏈流向圖與 CNSA 2.0 演算法診斷工具。">
+  <meta property="og:url" content="https://nsa-pqc-migration-tracker.gh.miniasp.com/">
+  <!-- 注意：Facebook 爬蟲必須使用完整 HTTPS 絕對路徑 (不可使用相對路徑或 data URI)；og-image.png 為 1200x630 PNG -->
+  <meta property="og:image" content="https://nsa-pqc-migration-tracker.gh.miniasp.com/og-image.png">
+  <meta property="og:image:secure_url" content="https://nsa-pqc-migration-tracker.gh.miniasp.com/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NSA 邁向後量子密碼的立即行動 (PP-26-4956) 互動儀表板與 CNSA 2.0 轉型指南預覽圖">
+  <meta property="article:published_time" content="2026-12-01T00:00:00+08:00">
+  <meta property="article:section" content="網路安全與後量子密碼學">
+  <meta property="article:tag" content="後量子密碼學 (PQC)">
+  <meta property="article:tag" content="CNSA 2.0">
+  <meta property="article:tag" content="TLS 1.3">
+  <meta property="article:tag" content="NSA 網路安全建議">
+
+  <!-- Twitter Cards Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="邁向後量子密碼的立即行動 | NSA 網路安全建議互動報表 (PP-26-4956)">
+  <meta name="twitter:description" content="完整收錄 NSA 2026 年 12 月 PQC 立即行動清單、即時轉型進度儀表板、TLS 1.3 信任鏈動態流向圖與 CNSA 2.0 / 1.0 演算法診斷。">
+  <meta name="twitter:image" content="https://nsa-pqc-migration-tracker.gh.miniasp.com/og-image.png">
+  <meta name="twitter:image:alt" content="NSA 邁向後量子密碼的立即行動 (PP-26-4956) 互動儀表板與 CNSA 2.0 轉型指南預覽圖">
+
+  <!-- JSON-LD 結構化資料 (TechArticle) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "邁向後量子密碼的立即行動 | NSA 網路安全建議互動報表 (PP-26-4956)",
+    "description": "美國國家安全局 (NSA) 2026 年 12 月 1.0 版網路安全建議報告 (PP-26-4956) 繁體中文互動式文件，協助組織依第 14412 號行政命令加速後量子密碼學 (PQC) 轉型，涵蓋六大立即行動、TLS 1.3 設定與 CNSA 2.0 / 1.0 演算法對照。",
+    "datePublished": "2026-12-01T00:00:00+08:00",
+    "inLanguage": "zh-TW",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://nsa-pqc-migration-tracker.gh.miniasp.com/og-image.png",
+      "width": 1200,
+      "height": 630
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "美國國家安全局 (National Security Agency, NSA)"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Will 保哥的技術交流中心",
+      "url": "https://www.facebook.com/will.fans/",
+      "sameAs": [
+        "https://www.facebook.com/will.fans/"
+      ]
+    },
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "Post-Quantum Cryptography (PQC)"
+      },
+      {
+        "@type": "Thing",
+        "name": "Commercial National Security Algorithm Suite 2.0 (CNSA 2.0)"
+      },
+      {
+        "@type": "Thing",
+        "name": "Transport Layer Security 1.3 (TLS 1.3)"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: 僅載入 Plus Jakarta Sans 與 Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       1. 設計系統變數與基礎重置 (Design Tokens & Reset)
+       ========================================================================== */
+    :root {
+      /* 畫廊白與現代建築感色系 */
+      --bg-canvas: #F7F9FC;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #EEF3F9;
+      --border-hairline: #DCE4F0;
+      --border-strong: #CBD5E1;
+
+      /* 文字層級 (符合 WCAG AA 4.5:1) */
+      --text-primary: #0B1F3A;
+      --text-secondary: #475569;
+
+      /* 六大行動主題色彩 */
+      --c-act-1: #0066FF; /* 盤點：電光藍 */
+      --c-act-2: #00A878; /* TLS 1.3：翡翠綠 */
+      --c-act-3: #6D28D9; /* CA 與信任根：皇家紫 */
+      --c-act-4: #FF5A36; /* 憑證與簽章：珊瑚橘 */
+      --c-act-5: #F59E0B; /* 軟體與韌體：琥珀黃 */
+      --c-act-6: #E11D48; /* 隔離與偵測：洋紅 */
+
+      /* 狀態語意色 */
+      --c-ok-bg: #E6F7F1;
+      --c-ok-text: #046C4E;
+      --c-warn-bg: #FEF5E7;
+      --c-warn-text: #92400E;
+      --c-danger-bg: #FDE8EE;
+      --c-danger-text: #9F1239;
+
+      /* 字體與排版比例 (嚴格 3 階內文 + 1 階緊湊表格) */
+      --font-sans: 'Plus Jakarta Sans', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      --text-lead: 1.0625rem;   /* 17px */
+      --text-body: 0.9375rem;   /* 15px */
+      --text-small: 0.875rem;   /* 14px */
+      --text-table: 0.84375rem; /* 13.5px */
+
+      /* 圓角、陰影與動效曲線 */
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 2px 8px rgba(11, 31, 58, 0.04);
+      --shadow-md: 0 8px 24px rgba(11, 31, 58, 0.07);
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --dur-fast: 200ms;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    a {
+      color: var(--c-act-1);
+      text-decoration: none;
+      transition: color var(--dur-fast) var(--ease-out);
+    }
+
+    a:hover {
+      color: #0047B3;
+      text-decoration: underline;
+    }
+
+    /* ==========================================================================
+       2. 頂部單行固定導覽列 (Sticky Single-Row Navbar)
+       ========================================================================== */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(247, 249, 252, 0.88);
+      border-bottom: 1px solid transparent;
+      transition: background-color var(--dur-fast) var(--ease-out),
+                  border-color var(--dur-fast) var(--ease-out),
+                  box-shadow var(--dur-fast) var(--ease-out);
+    }
+
+    .topbar.scrolled {
+      background-color: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom-color: var(--border-hairline);
+      box-shadow: 0 4px 16px rgba(11, 31, 58, 0.05);
+    }
+
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+
+    .brand-title:hover {
+      text-decoration: none;
+      color: var(--c-act-1);
+    }
+
+    .brand-mark {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, var(--c-act-1) 0%, var(--c-act-2) 50%, var(--c-act-3) 100%);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-link {
+      font-size: var(--text-small);
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      transition: color var(--dur-fast) var(--ease-out),
+                  background-color var(--dur-fast) var(--ease-out);
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--text-primary);
+      background-color: var(--bg-subtle);
+      text-decoration: none;
+    }
+
+    /* ==========================================================================
+       3. 主容器與開屏標題區 (Main Container & Compact Header)
+       ========================================================================== */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 32px 24px 80px;
+    }
+
+    .doc-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 28px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .doc-header-main {
+      max-width: 760px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 3.6vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.18;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .doc-summary {
+      font-size: var(--text-lead);
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      appearance: none;
+      border: none;
+      background-color: var(--c-act-1);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: var(--text-small);
+      font-weight: 700;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(0, 102, 255, 0.22);
+      transition: background-color var(--dur-fast) var(--ease-out),
+                  transform var(--dur-fast) var(--ease-out),
+                  box-shadow var(--dur-fast) var(--ease-out);
+    }
+
+    .btn-primary:hover {
+      background-color: #0052CC;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(0, 102, 255, 0.28);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-ghost {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-surface);
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: var(--text-small);
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: color var(--dur-fast) var(--ease-out),
+                  border-color var(--dur-fast) var(--ease-out),
+                  background-color var(--dur-fast) var(--ease-out);
+    }
+
+    .btn-ghost:hover {
+      color: var(--text-primary);
+      border-color: var(--text-primary);
+      background-color: var(--bg-subtle);
+    }
+
+    .btn-ghost.confirming {
+      border-color: var(--c-act-6);
+      color: var(--c-act-6);
+      background-color: var(--c-danger-bg);
+    }
+
+    /* 區塊通用標題 */
+    .section-block {
+      margin-top: 52px;
+      scroll-margin-top: 84px;
+    }
+
+    .section-block.first-section {
+      margin-top: 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .section-desc {
+      font-size: var(--text-body);
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+      max-width: 820px;
+    }
+
+    /* ==========================================================================
+       4. 互動轉型儀表板 (Dashboard: Donut + Multi-color Bars + Matrix)
+       ========================================================================== */
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: 290px 1fr 1.15fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel-title {
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* 環形完成度圖表 */
+    .donut-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 6px 0;
+    }
+
+    .donut-svg {
+      width: 176px;
+      height: 176px;
+      overflow: visible;
+    }
+
+    .donut-track {
+      fill: none;
+      stroke: var(--bg-subtle);
+      stroke-width: 16;
+    }
+
+    .donut-progress {
+      fill: none;
+      stroke: url(#donutGradient);
+      stroke-width: 16;
+      stroke-linecap: round;
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+      transition: stroke-dashoffset 450ms var(--ease-out);
+    }
+
+    .donut-pct {
+      font-size: 2rem;
+      font-weight: 800;
+      fill: var(--text-primary);
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+
+    .donut-sub {
+      font-size: 0.875rem;
+      font-weight: 600;
+      fill: var(--text-secondary);
+      text-anchor: middle;
+    }
+
+    .donut-meta {
+      margin-top: 14px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-hairline);
+      text-align: center;
+    }
+
+    .meta-stat-val {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .meta-stat-label {
+      font-size: var(--text-small);
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    /* 六大行動分項進度橫條圖 */
+    .bar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .bar-item {
+      appearance: none;
+      border: none;
+      background: transparent;
+      width: 100%;
+      text-align: left;
+      cursor: pointer;
+      padding: 4px 6px;
+      margin: -4px -6px;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      transition: background-color var(--dur-fast) var(--ease-out);
+    }
+
+    .bar-item:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: var(--text-small);
+      margin-bottom: 6px;
+    }
+
+    .bar-name {
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .bar-count {
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .bar-track {
+      height: 10px;
+      width: 100%;
+      background-color: var(--bg-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      width: 0%;
+      transition: width 420ms var(--ease-out);
+    }
+
+    /* 影響範圍 vs 實作複雜度互動矩陣圖 */
+    .matrix-container {
+      position: relative;
+      width: 100%;
+    }
+
+    .matrix-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    .matrix-bubble {
+      cursor: pointer;
+      transition: transform var(--dur-fast) var(--ease-out),
+                  opacity var(--dur-fast) var(--ease-out);
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .matrix-bubble:hover {
+      transform: scale(1.16);
+    }
+
+    .matrix-tooltip {
+      position: absolute;
+      pointer-events: none;
+      background-color: var(--text-primary);
+      color: #FFFFFF;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      font-size: var(--text-small);
+      line-height: 1.45;
+      max-width: 240px;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity var(--dur-fast) var(--ease-out),
+                  transform var(--dur-fast) var(--ease-out);
+      z-index: 20;
+    }
+
+    .matrix-tooltip.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       5. 分段切換控制項 (Segmented Control)
+       ========================================================================== */
+    .segmented {
+      display: inline-flex;
+      background-color: var(--bg-subtle);
+      padding: 4px;
+      border-radius: 10px;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: var(--text-small);
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background-color var(--dur-fast) var(--ease-out),
+                  color var(--dur-fast) var(--ease-out),
+                  box-shadow var(--dur-fast) var(--ease-out);
+    }
+
+    .seg-btn:hover {
+      color: var(--text-primary);
+    }
+
+    .seg-btn.active {
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      box-shadow: 0 2px 6px rgba(11, 31, 58, 0.08);
+    }
+
+    /* ==========================================================================
+       6. 動態架構流向圖 (TLS 1.3 & PQC Trust Chain SVG)
+       ========================================================================== */
+    .arch-panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      overflow-x: auto;
+    }
+
+    .arch-svg {
+      width: 100%;
+      min-width: 820px;
+      height: auto;
+      display: block;
+    }
+
+    .flow-line {
+      stroke-dasharray: 7 7;
+      animation: flowDash 1.4s linear infinite;
+    }
+
+    @keyframes flowDash {
+      to {
+        stroke-dashoffset: -28;
+      }
+    }
+
+    .arch-node-rect {
+      transition: stroke var(--dur-fast) var(--ease-out),
+                  fill var(--dur-fast) var(--ease-out);
+    }
+
+    .arch-mode-summary {
+      margin-top: 16px;
+      padding: 14px 18px;
+      background-color: var(--bg-subtle);
+      border-radius: var(--radius-md);
+      font-size: var(--text-body);
+      color: var(--text-primary);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* ==========================================================================
+       7. 六大立即行動互動清單 (Six Actions Interactive Checklist)
+       ========================================================================== */
+    .actions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .action-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-left: 6px solid var(--act-color, var(--c-act-1));
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      scroll-margin-top: 88px;
+      transition: box-shadow var(--dur-fast) var(--ease-out),
+                  transform var(--dur-fast) var(--ease-out);
+    }
+
+    .action-card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .action-card.hidden-by-filter {
+      display: none;
+    }
+
+    .action-header {
+      width: 100%;
+      appearance: none;
+      border: none;
+      background: transparent;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      text-align: left;
+      font-family: var(--font-sans);
+    }
+
+    .action-header-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .action-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--act-color);
+      color: #FFFFFF;
+      font-size: 1.125rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .action-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.35;
+    }
+
+    .action-header-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+
+    .action-progress-text {
+      font-size: var(--text-small);
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .chevron {
+      width: 20px;
+      height: 20px;
+      color: var(--text-secondary);
+      transition: transform var(--dur-fast) var(--ease-out);
+    }
+
+    .action-card.open .chevron {
+      transform: rotate(180deg);
+    }
+
+    .action-body {
+      display: none;
+      padding: 0 24px 22px 78px;
+      border-top: 1px solid var(--bg-subtle);
+    }
+
+    .action-card.open .action-body {
+      display: block;
+    }
+
+    .action-intro {
+      font-size: var(--text-body);
+      color: var(--text-secondary);
+      margin: 16px 0 18px;
+    }
+
+    .checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-canvas);
+      cursor: pointer;
+      transition: background-color var(--dur-fast) var(--ease-out);
+    }
+
+    .check-item:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    .check-item input[type="checkbox"] {
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border: 2px solid var(--border-strong);
+      border-radius: 6px;
+      background-color: #FFFFFF;
+      margin-top: 2px;
+      flex-shrink: 0;
+      cursor: pointer;
+      position: relative;
+      transition: background-color var(--dur-fast) var(--ease-out),
+                  border-color var(--dur-fast) var(--ease-out);
+    }
+
+    .check-item input[type="checkbox"]:checked {
+      background-color: var(--act-color);
+      border-color: var(--act-color);
+    }
+
+    .check-item input[type="checkbox"]:checked::after {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 1px;
+      width: 6px;
+      height: 11px;
+      border: solid #FFFFFF;
+      border-width: 0 2.5px 2.5px 0;
+      transform: rotate(45deg);
+    }
+
+    .check-text {
+      font-size: var(--text-body);
+      color: var(--text-primary);
+      transition: color var(--dur-fast) var(--ease-out);
+    }
+
+    .check-item.checked .check-text {
+      color: var(--text-secondary);
+      text-decoration: line-through;
+      text-decoration-color: var(--border-strong);
+    }
+
+    .check-sublist {
+      margin-top: 6px;
+      padding-left: 18px;
+      font-size: var(--text-small);
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .footnote-box {
+      margin-top: 16px;
+      padding: 12px 16px;
+      background-color: var(--bg-subtle);
+      border-radius: var(--radius-sm);
+      font-size: var(--text-small);
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       8. 演算法合規診斷器與附錄表格 (Diagnostic & Appendix Tables)
+       ========================================================================== */
+    .diagnostic-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .diag-label {
+      display: block;
+      font-size: var(--text-small);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .diag-select {
+      width: 100%;
+      font-family: var(--font-sans);
+      font-size: var(--text-body);
+      font-weight: 600;
+      color: var(--text-primary);
+      background-color: var(--bg-canvas);
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 11px 14px;
+      cursor: pointer;
+      transition: border-color var(--dur-fast) var(--ease-out);
+    }
+
+    .diag-select:focus {
+      outline: none;
+      border-color: var(--c-act-1);
+    }
+
+    .diag-result {
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background-color: var(--c-ok-bg);
+      color: var(--c-ok-text);
+      transition: background-color var(--dur-fast) var(--ease-out),
+                  color var(--dur-fast) var(--ease-out);
+    }
+
+    .diag-result.status-warn {
+      background-color: var(--c-warn-bg);
+      color: var(--c-warn-text);
+    }
+
+    .diag-result.status-danger {
+      background-color: var(--c-danger-bg);
+      color: var(--c-danger-text);
+    }
+
+    .diag-status-title {
+      font-size: 1.0625rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .diag-status-desc {
+      font-size: var(--text-body);
+      line-height: 1.55;
+    }
+
+    /* 附錄表格 */
+    .tables-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .tables-grid.side-by-side {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .table-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      overflow-x: auto;
+    }
+
+    .table-card.hidden {
+      display: none;
+    }
+
+    .table-heading {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: var(--text-table);
+      min-width: 520px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border-hairline);
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    tr.group-row td {
+      background-color: #F1F5FB;
+      font-weight: 700;
+      color: var(--c-act-1);
+      padding: 9px 12px;
+    }
+
+    /* ==========================================================================
+       9. 參考資源與頁尾 (Resources & Footer)
+       ========================================================================== */
+    .ref-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 14px;
+    }
+
+    .ref-item {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      font-size: var(--text-small);
+      color: var(--text-secondary);
+      display: flex;
+      gap: 12px;
+    }
+
+    .ref-num {
+      font-weight: 800;
+      color: var(--c-act-1);
+      flex-shrink: 0;
+    }
+
+    .ref-title {
+      color: var(--text-primary);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .doc-footer {
+      margin-top: 56px;
+      padding-top: 32px;
+      border-top: 2px solid var(--border-hairline);
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 0.9fr;
+      gap: 28px;
+      font-size: var(--text-small);
+      color: var(--text-secondary);
+    }
+
+    .footer-col h3 {
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .footer-col p {
+      margin-bottom: 8px;
+    }
+
+    /* --- 全站頁尾 (Site Footer)：版權、授權、資料來源與商標聲明 --- */
+    .site-footer {
+      position: relative;
+      background-color: #0B1F3A;
+      color: #B7C6DA;
+    }
+
+    .site-footer::before {
+      content: "";
+      display: block;
+      height: 3px;
+      background: linear-gradient(90deg, var(--c-act-1) 0%, var(--c-act-2) 50%, var(--c-act-3) 100%);
+    }
+
+    .site-footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 44px 24px 32px;
+      display: grid;
+      grid-template-columns: 1.7fr 1fr 1.4fr;
+      gap: 40px;
+    }
+
+    .footer-brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.0625rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .footer-brand-link:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-brand-link .brand-mark {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+    }
+
+    .footer-tagline {
+      margin-top: 12px;
+      max-width: 40ch;
+      font-size: var(--text-small);
+      line-height: 1.7;
+      color: #B7C6DA;
+    }
+
+    .footer-meta {
+      margin-top: 14px;
+      font-size: 0.8125rem;
+      color: #8C9DB4;
+    }
+
+    .footer-heading {
+      margin-bottom: 14px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #FFFFFF;
+    }
+
+    .footer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: var(--text-small);
+      line-height: 1.55;
+    }
+
+    .footer-list a {
+      color: #9DBEF0;
+      text-decoration: none;
+      text-underline-offset: 3px;
+    }
+
+    .footer-list a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    .footer-list .footer-note {
+      color: #8C9DB4;
+      font-size: 0.8125rem;
+    }
+
+    .site-footer a:focus-visible {
+      outline: 2px solid #FFFFFF;
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
+
+    .site-footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .site-footer-bottom-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 18px 24px 26px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 28px;
+      font-size: 0.8125rem;
+      color: #93A5BD;
+    }
+
+    .footer-credit {
+      color: #B7C6DA;
+    }
+
+    .footer-credit a {
+      color: #FFFFFF;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-credit a:hover {
+      color: #9DBEF0;
+    }
+
+    .footer-legal {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 12px;
+    }
+
+    .footer-legal a {
+      color: #9DBEF0;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-legal a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-dot {
+      color: #5A6E8A;
+    }
+
+    /* ==========================================================================
+       10. 捲動進場動畫與無障礙動態偏好 (Reveal & Reduced Motion)
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 480ms var(--ease-out),
+                  transform 480ms var(--ease-out);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .flow-line { animation: none; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+
+    /* ==========================================================================
+       11. 響應式斷點 (Responsive Breakpoints)
+       ========================================================================== */
+    @media (max-width: 1060px) {
+      .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .dashboard-grid > .panel:last-child {
+        grid-column: 1 / -1;
+      }
+      .tables-grid.side-by-side {
+        grid-template-columns: 1fr;
+      }
+      .site-footer-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+      .footer-brand {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .topbar-inner {
+        padding: 0 16px;
+      }
+      .container {
+        padding: 24px 16px 64px;
+      }
+      .dashboard-grid {
+        grid-template-columns: 1fr;
+      }
+      .diagnostic-box {
+        grid-template-columns: 1fr;
+      }
+      .action-header {
+        padding: 16px;
+      }
+      .action-body {
+        padding: 0 16px 18px 16px;
+      }
+      .doc-footer {
+        grid-template-columns: 1fr;
+      }
+      .site-footer-inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 36px 16px 24px;
+      }
+      .site-footer-bottom-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 16px 24px;
+      }
+    }
+
+    /* ==========================================================================
+       12. 友善列印樣式 (@media print)
+       ========================================================================== */
+    @media print {
+      body {
+        background-color: #FFFFFF;
+        color: #000000;
+      }
+      .topbar, .header-actions, .segmented, .diagnostic-box select {
+        display: none !important;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+      .panel, .arch-panel, .action-card, .table-card, .ref-item {
+        box-shadow: none !important;
+        break-inside: avoid;
+        border-color: #CBD5E1;
+      }
+      .action-body {
+        display: block !important;
+      }
+      .action-card.hidden-by-filter, .table-card.hidden {
+        display: block !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .site-footer {
+        background-color: #FFFFFF;
+        color: #000000;
+        break-inside: avoid;
+      }
+      .site-footer::before,
+      .footer-nav {
+        display: none !important;
+      }
+      .site-footer-inner {
+        grid-template-columns: 1fr 1fr;
+        padding: 20px 0 8px;
+        gap: 20px;
+      }
+      .site-footer-bottom {
+        border-top-color: #CBD5E1;
+      }
+      .site-footer-bottom-inner {
+        padding: 10px 0 0;
+      }
+      .footer-brand-link,
+      .footer-heading,
+      .footer-credit,
+      .footer-credit a,
+      .footer-list a,
+      .footer-legal a {
+        color: #000000;
+      }
+      .footer-tagline,
+      .footer-meta,
+      .footer-list .footer-note,
+      .site-footer-bottom-inner {
+        color: #1F2937;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 頂部單行固定導覽列 -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-title">
+        <span class="brand-mark" aria-hidden="true"></span>
+        NSA PQC 行動指南
+      </a>
+      <nav class="nav-links" aria-label="主要導覽">
+        <a href="#dashboard" class="nav-link">轉型儀表板</a>
+        <a href="#architecture" class="nav-link">TLS 1.3 與信任鏈</a>
+        <a href="#actions" class="nav-link">六大立即行動</a>
+        <a href="#appendix" class="nav-link">演算法診斷與附錄</a>
+        <a href="#resources" class="nav-link">參考資源</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- 開屏標題與操作列 -->
+    <div class="doc-header">
+      <div class="doc-header-main">
+        <h1>邁向後量子密碼的立即行動</h1>
+        <p class="doc-summary">依第 14412 號行政命令，優先取得影響最廣的過渡期安全成效。</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn-primary" id="btnPrint">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+          匯出／列印評估報表
+        </button>
+        <button type="button" class="btn-ghost" id="btnReset">重設勾選</button>
+      </div>
+    </div>
+
+    <!-- 區塊一：即時 PQC 轉型進度與風險評估儀表板 -->
+    <section class="section-block first-section" id="dashboard" aria-labelledby="heading-dashboard">
+      <div class="dashboard-grid">
+        <!-- 1. 動態環形完成度圖表 -->
+        <div class="panel">
+          <div class="panel-title">
+            <span>整體轉型完成度</span>
+            <span class="tabular-nums" id="donutHeaderRatio" style="color: var(--c-act-1);">0 / 28</span>
+          </div>
+          <div class="donut-wrap">
+            <svg class="donut-svg" viewBox="0 0 180 180" role="img" aria-label="PQC 轉型完成度環形圖">
+              <defs>
+                <linearGradient id="donutGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0066FF"/>
+                  <stop offset="50%" stop-color="#00A878"/>
+                  <stop offset="100%" stop-color="#6D28D9"/>
+                </linearGradient>
+              </defs>
+              <circle class="donut-track" cx="90" cy="90" r="72"></circle>
+              <circle class="donut-progress" id="donutProgress" cx="90" cy="90" r="72" stroke-dasharray="452.39" stroke-dashoffset="452.39"></circle>
+              <text class="donut-pct tabular-nums" id="donutPctText" x="90" y="84">0%</text>
+              <text class="donut-sub" x="90" y="110">已完成項目</text>
+            </svg>
+            <div class="donut-meta tabular-nums">
+              <div>
+                <div class="meta-stat-val" id="statCompletedActions">0 / 6</div>
+                <div class="meta-stat-label">完成行動階段</div>
+              </div>
+              <div>
+                <div class="meta-stat-val" id="statRemainingTasks">28</div>
+                <div class="meta-stat-label">待辦檢查項</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. 六大行動分項進度橫條圖 -->
+        <div class="panel">
+          <div class="panel-title">
+            <span>六大行動分項進度</span>
+            <span style="font-size: 13px; color: var(--text-secondary); font-weight: 500;">點擊跳轉步驟</span>
+          </div>
+          <div class="bar-list" id="actionBarList">
+            <!-- 由 JS 動態生成 6 個彩色進度條 -->
+          </div>
+        </div>
+
+        <!-- 3. 影響範圍 vs. 實作複雜度互動矩陣圖 -->
+        <div class="panel">
+          <div class="panel-title">
+            <span>影響範圍 vs. 實作複雜度矩陣</span>
+            <span style="font-size: 13px; color: var(--text-secondary); font-weight: 500;">懸停檢視優先序</span>
+          </div>
+          <div class="matrix-container" id="matrixContainer">
+            <svg class="matrix-svg" viewBox="0 0 380 245" role="img" aria-label="六大行動影響範圍與實作複雜度散佈圖">
+              <!-- 背景象限底色 -->
+              <rect x="44" y="12" width="160" height="96" rx="8" fill="#E6F7F1" opacity="0.65"></rect>
+              <text x="54" y="30" font-size="11.5" font-weight="700" fill="#046C4E">快速成效優先區</text>
+              <!-- 格線 -->
+              <line x1="44" y1="108" x2="364" y2="108" stroke="#DCE4F0" stroke-dasharray="4 4"></line>
+              <line x1="204" y1="12" x2="204" y2="204" stroke="#DCE4F0" stroke-dasharray="4 4"></line>
+              <!-- 座標軸 -->
+              <line x1="44" y1="12" x2="44" y2="204" stroke="#94A3B8" stroke-width="1.5"></line>
+              <line x1="44" y1="204" x2="364" y2="204" stroke="#94A3B8" stroke-width="1.5"></line>
+              <!-- 軸標籤 -->
+              <text x="204" y="232" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">工程依賴與實作複雜度 (低 → 高)</text>
+              <text x="14" y="108" text-anchor="middle" font-size="12" font-weight="600" fill="#475569" transform="rotate(-90 14 108)">風險降低影響範圍 (低 → 高)</text>
+              <!-- 互動氣泡群組由 JS 繪製 -->
+              <g id="matrixBubbles"></g>
+            </svg>
+            <div class="matrix-tooltip" id="matrixTooltip"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊二：動態架構視覺化 (TLS 1.3 與 PQC 信任鏈流向圖) -->
+    <section class="section-block reveal" id="architecture" aria-labelledby="heading-arch">
+      <div class="section-head">
+        <h2 id="heading-arch">TLS 1.3 與 PQC 信任鏈流向圖</h2>
+        <div class="segmented" role="tablist" aria-label="密碼模式切換">
+          <button type="button" class="seg-btn active" data-arch-mode="cnsa2" role="tab" aria-selected="true">CNSA 2.0 目標模式</button>
+          <button type="button" class="seg-btn" data-arch-mode="cnsa1" role="tab" aria-selected="false">CNSA 1.0 過渡模式</button>
+        </div>
+      </div>
+      <p class="section-desc">視覺化呈現從掌握密碼可視性、升級 TLS 1.3 加密設定檔、建置信任根與憑證簽章，到隔離與偵測殘留弱密碼的完整端對端路徑。</p>
+
+      <div class="arch-panel">
+        <svg class="arch-svg" viewBox="0 0 1040 210" role="img" aria-label="PQC 轉型架構資料流向圖">
+          <!-- 連接線與封包脈衝動畫 -->
+          <line x1="186" y1="100" x2="226" y2="100" stroke="#0066FF" stroke-width="3" class="flow-line"></line>
+          <line x1="396" y1="100" x2="436" y2="100" stroke="#00A878" stroke-width="3" class="flow-line"></line>
+          <line x1="606" y1="100" x2="646" y2="100" stroke="#6D28D9" stroke-width="3" class="flow-line"></line>
+          <line x1="816" y1="100" x2="856" y2="100" stroke="#FF5A36" stroke-width="3" class="flow-line"></line>
+
+          <!-- 節點 1：盤點可視性 -->
+          <g transform="translate(16, 26)">
+            <rect class="arch-node-rect" width="170" height="148" rx="14" fill="#F0F6FF" stroke="#0066FF" stroke-width="2"></rect>
+            <rect width="170" height="8" rx="4" fill="#0066FF"></rect>
+            <text x="16" y="36" font-size="14" font-weight="800" fill="#0B1F3A">1. 盤點可視性</text>
+            <text x="16" y="58" font-size="12.5" fill="#475569">TLS / IPsec / SSH</text>
+            <text x="16" y="76" font-size="12.5" fill="#475569">PKI / 程式碼簽章</text>
+            <rect x="16" y="96" width="138" height="34" rx="7" fill="#FFFFFF"></rect>
+            <text id="archNode1Algo" x="85" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#0066FF">篩選非 CNSA 2.0</text>
+          </g>
+
+          <!-- 節點 2：TLS 1.3 金鑰交換 -->
+          <g transform="translate(226, 26)">
+            <rect class="arch-node-rect" width="170" height="148" rx="14" fill="#ECFDF5" stroke="#00A878" stroke-width="2"></rect>
+            <rect width="170" height="8" rx="4" fill="#00A878"></rect>
+            <text x="16" y="36" font-size="14" font-weight="800" fill="#0B1F3A">2. TLS 1.3 加密</text>
+            <text id="archNode2Sub" x="16" y="58" font-size="12.5" fill="#475569">混合金鑰交換</text>
+            <text id="archNode2Spec" x="16" y="76" font-size="12.5" fill="#475569">IETF RFC 10024</text>
+            <rect x="16" y="96" width="138" height="34" rx="7" fill="#FFFFFF"></rect>
+            <text id="archNode2Algo" x="85" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#00A878">ML-KEM-1024</text>
+          </g>
+
+          <!-- 節點 3：PQC CA 與信任根 -->
+          <g transform="translate(436, 26)">
+            <rect class="arch-node-rect" width="170" height="148" rx="14" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"></rect>
+            <rect width="170" height="8" rx="4" fill="#6D28D9"></rect>
+            <text x="16" y="36" font-size="14" font-weight="800" fill="#0B1F3A">3. CA 與信任根</text>
+            <text x="16" y="58" font-size="12.5" fill="#475569">更新 PKI 基礎架構</text>
+            <text x="16" y="76" font-size="12.5" fill="#475569">基礎長度驗證</text>
+            <rect x="16" y="96" width="138" height="34" rx="7" fill="#FFFFFF"></rect>
+            <text id="archNode3Algo" x="85" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#6D28D9">RSA 3K / P-384</text>
+          </g>
+
+          <!-- 節點 4：憑證與程式碼簽章 -->
+          <g transform="translate(646, 26)">
+            <rect class="arch-node-rect" width="170" height="148" rx="14" fill="#FFF4F1" stroke="#FF5A36" stroke-width="2"></rect>
+            <rect width="170" height="8" rx="4" fill="#FF5A36"></rect>
+            <text x="16" y="36" font-size="14" font-weight="800" fill="#0B1F3A">4. 憑證與簽章</text>
+            <text x="16" y="58" font-size="12.5" fill="#475569">X.509 / ICAM 身分</text>
+            <text x="16" y="76" font-size="12.5" fill="#475569">軟體與韌體重簽</text>
+            <rect x="16" y="96" width="138" height="34" rx="7" fill="#FFFFFF"></rect>
+            <text id="archNode4Algo" x="85" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#FF5A36">ML-DSA-87 / LMS</text>
+          </g>
+
+          <!-- 節點 5：隔離與即時偵測 -->
+          <g transform="translate(856, 26)">
+            <rect class="arch-node-rect" width="170" height="148" rx="14" fill="#FFF1F4" stroke="#E11D48" stroke-width="2"></rect>
+            <rect width="170" height="8" rx="4" fill="#E11D48"></rect>
+            <text x="16" y="36" font-size="14" font-weight="800" fill="#0B1F3A">5. 隔離與偵測</text>
+            <text x="16" y="58" font-size="12.5" fill="#475569">網路分段限制路徑</text>
+            <text x="16" y="76" font-size="12.5" fill="#475569">即時流量弱密碼偵測</text>
+            <rect x="16" y="96" width="138" height="34" rx="7" fill="#FFFFFF"></rect>
+            <text id="archNode5Algo" x="85" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#E11D48">POA&amp;M 緩解追蹤</text>
+          </g>
+        </svg>
+
+        <div class="arch-mode-summary" id="archModeSummary">
+          <span><strong>目前檢視：CNSA 2.0 目標模式</strong> (對稱加密 AES-256、金鑰建立 ML-KEM-1024、數位簽章 ML-DSA-87、雜湊 SHA-384/512)</span>
+          <span style="color: var(--c-act-2); font-weight: 700;">核准用於國家安全系統 (NSS) 後量子標準</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊三：NSA 六大立即行動互動清單 -->
+    <section class="section-block reveal" id="actions" aria-labelledby="heading-actions">
+      <div class="section-head">
+        <h2 id="heading-actions">六大立即行動互動清單</h2>
+        <div class="segmented" role="tablist" aria-label="篩選行動步驟">
+          <button type="button" class="seg-btn active" data-filter="all" role="tab" aria-selected="true">全部步驟</button>
+          <button type="button" class="seg-btn" data-filter="incomplete" role="tab" aria-selected="false">尚未完成</button>
+          <button type="button" class="seg-btn" data-filter="completed" role="tab" aria-selected="false">已完成</button>
+        </div>
+      </div>
+      <p class="section-desc">勾選各項檢查細目將自動儲存於本機瀏覽器，並即時連動頂部轉型儀表板與分項進度報表。</p>
+
+      <div class="actions-list" id="actionsContainer">
+        <!-- 由 JS 依據完整 NSA 報告資料渲染 6 張可展開互動卡片 -->
+      </div>
+    </section>
+
+    <!-- 區塊四：演算法合規診斷器 + 附錄 CNSA 2.0 與 1.0 對照表 -->
+    <section class="section-block reveal" id="appendix" aria-labelledby="heading-appendix">
+      <div class="section-head">
+        <h2 id="heading-appendix">演算法合規快速診斷與附錄對照</h2>
+        <div class="segmented" role="tablist" aria-label="附錄表格檢視切換">
+          <button type="button" class="seg-btn active" data-table-view="cnsa2" role="tab" aria-selected="true">CNSA 2.0 (2025 年 3 月)</button>
+          <button type="button" class="seg-btn" data-table-view="cnsa1" role="tab" aria-selected="false">CNSA 1.0 (2016 年 10 月)</button>
+          <button type="button" class="seg-btn" data-table-view="both" role="tab" aria-selected="false">並排對照檢視</button>
+        </div>
+      </div>
+
+      <!-- 互動診斷器 -->
+      <div class="diagnostic-box">
+        <div>
+          <label for="algoSelect" class="diag-label">選擇現有系統使用的演算法進行快速診斷</label>
+          <select id="algoSelect" class="diag-select">
+            <option value="ML-KEM-1024">ML-KEM-1024 (原 CRYSTALS-Kyber)</option>
+            <option value="ML-DSA-87">ML-DSA-87 (原 CRYSTALS-Dilithium)</option>
+            <option value="AES-256">AES-256</option>
+            <option value="LMS SHA-256/192">LMS SHA-256/192</option>
+            <option value="SHA3-512">SHA3-512 (SHA-3)</option>
+            <option value="SHA-384">SHA-384</option>
+            <option value="ECDH P-384">ECDH P-384</option>
+            <option value="RSA 3072">RSA 3072</option>
+            <option value="RSA 2048">RSA 2048</option>
+            <option value="ECDSA P-256">ECDSA P-256</option>
+            <option value="DSA">DSA</option>
+            <option value="EdDSA">EdDSA</option>
+            <option value="DH IKE Group 22-24">DH IKE Group 22-24</option>
+            <option value="SHA-256">SHA-256</option>
+          </select>
+        </div>
+        <div class="diag-result" id="diagResult" aria-live="polite">
+          <div class="diag-status-title" id="diagStatusTitle"></div>
+          <div class="diag-status-desc" id="diagStatusDesc"></div>
+        </div>
+      </div>
+
+      <!-- 附錄完整表格 -->
+      <div class="tables-grid" id="tablesGrid">
+        <!-- 表一：CNSA 2.0 -->
+        <div class="table-card" id="tableCnsa2">
+          <div class="table-heading">表一：出自 CNSS 政策第 15 號 (2025 年 3 月) 的 CNSA 2.0 演算法</div>
+          <table>
+            <thead>
+              <tr>
+                <th>演算法</th>
+                <th>功能</th>
+                <th>規範</th>
+                <th>參數</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="group-row"><td colspan="4">通用演算法</td></tr>
+              <tr>
+                <td><strong>進階加密標準 (AES)</strong></td>
+                <td>用於資訊保護的對稱式區塊加密法</td>
+                <td class="tabular-nums">FIPS PUB 197</td>
+                <td>所有機密等級皆使用 256 位元金鑰。</td>
+              </tr>
+              <tr>
+                <td><strong>ML-KEM (原 CRYSTALS-Kyber)</strong></td>
+                <td>用於金鑰建立的非對稱式演算法</td>
+                <td class="tabular-nums">FIPS PUB 203</td>
+                <td>所有機密等級皆使用 ML-KEM-1024。</td>
+              </tr>
+              <tr>
+                <td><strong>ML-DSA (原 CRYSTALS-Dilithium)</strong></td>
+                <td>用於任何使用情境之數位簽章的非對稱式演算法，包含韌體與軟體簽章</td>
+                <td class="tabular-nums">FIPS PUB 204</td>
+                <td>所有機密等級皆使用 ML-DSA-87。</td>
+              </tr>
+              <tr>
+                <td><strong>安全雜湊演算法 (SHA)</strong></td>
+                <td>用於計算資訊濃縮表示法的演算法</td>
+                <td class="tabular-nums">FIPS PUB 180-4</td>
+                <td>所有機密等級皆使用 SHA-384 或 SHA-512。</td>
+              </tr>
+              <tr class="group-row"><td colspan="4">特定應用允許之演算法</td></tr>
+              <tr>
+                <td><strong>Leighton-Micali 簽章 (LMS) 與擴展梅克爾簽章方案 (XMSS)</strong></td>
+                <td>用於韌體與軟體數位簽章的非對稱式演算法</td>
+                <td class="tabular-nums">NIST SP 800-208</td>
+                <td>所有機密等級皆核准使用所有參數。建議使用 LMS SHA-256/192。</td>
+              </tr>
+              <tr>
+                <td><strong>安全雜湊演算法 3 (SHA-3)</strong></td>
+                <td>用於計算資訊濃縮表示法，作為硬體完整性一部分的演算法</td>
+                <td class="tabular-nums">FIPS PUB 202</td>
+                <td>僅允許用於內部硬體功能 (例如開機完整性檢查) 時使用 SHA3-384 或 SHA3-512。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 表二：CNSA 1.0 -->
+        <div class="table-card hidden" id="tableCnsa1">
+          <div class="table-heading">表二：出自 CNSS 政策第 15 號 (2016 年 10 月) 的 CNSA 1.0 演算法</div>
+          <table>
+            <thead>
+              <tr>
+                <th>演算法</th>
+                <th>功能</th>
+                <th>規範</th>
+                <th>參數</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>進階加密標準 (AES)</strong></td>
+                <td>用於資訊保護的對稱式區塊加密法</td>
+                <td class="tabular-nums">FIPS PUB 197</td>
+                <td>所有機密等級皆使用 256 位元金鑰。</td>
+              </tr>
+              <tr>
+                <td><strong>橢圓曲線 Diffie-Hellman (ECDH) 金鑰交換</strong></td>
+                <td>用於金鑰建立的非對稱式演算法</td>
+                <td class="tabular-nums">NIST SP 800-56A</td>
+                <td>所有機密等級皆使用 Curve P-384。</td>
+              </tr>
+              <tr>
+                <td><strong>橢圓曲線數位簽章演算法 (ECDSA)</strong></td>
+                <td>用於數位簽章的非對稱式演算法</td>
+                <td class="tabular-nums">FIPS PUB 186-4</td>
+                <td>所有機密等級皆使用 Curve P-384。</td>
+              </tr>
+              <tr>
+                <td><strong>安全雜湊演算法 (SHA)</strong></td>
+                <td>用於計算資訊濃縮表示法的演算法</td>
+                <td class="tabular-nums">FIPS PUB 180-4</td>
+                <td>所有機密等級皆使用 SHA-384。</td>
+              </tr>
+              <tr>
+                <td><strong>Diffie-Hellman (DH) 金鑰交換</strong></td>
+                <td>用於金鑰建立的非對稱式演算法</td>
+                <td class="tabular-nums">IETF RFC 3526</td>
+                <td>所有機密等級皆須至少 3072 位元模數。</td>
+              </tr>
+              <tr>
+                <td><strong>RSA</strong></td>
+                <td>用於金鑰建立的非對稱式演算法</td>
+                <td class="tabular-nums">FIPS SP 800-56B</td>
+                <td>所有機密等級皆須至少 3072 位元模數。</td>
+              </tr>
+              <tr>
+                <td><strong>RSA</strong></td>
+                <td>用於數位簽章的非對稱式演算法</td>
+                <td class="tabular-nums">FIPS PUB 186-4</td>
+                <td>所有機密等級皆須至少 3072 位元模數。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊五：官方參考資源 -->
+    <section class="section-block reveal" id="resources" aria-labelledby="heading-resources">
+      <div class="section-head">
+        <h2 id="heading-resources">官方參考資源</h2>
+      </div>
+      <ul class="ref-list">
+        <li class="ref-item">
+          <span class="ref-num tabular-nums">[1]</span>
+          <div>
+            <a class="ref-title" href="https://www.cnss.gov/CNSS/issuances/Policies.cfm" target="_blank" rel="noopener noreferrer">CNSS Policy 15: Use of Public Standards for Secure Information Sharing</a>
+            <span>Committee on National Security Systems (March 2025)</span>
+          </div>
+        </li>
+        <li class="ref-item">
+          <span class="ref-num tabular-nums">[2]</span>
+          <div>
+            <a class="ref-title" href="https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_v2.2.PDF" target="_blank" rel="noopener noreferrer">CNSA 2.0 and Quantum Computing FAQ</a>
+            <span>NSA (October 2026)</span>
+          </div>
+        </li>
+        <li class="ref-item">
+          <span class="ref-num tabular-nums">[3]</span>
+          <div>
+            <a class="ref-title" href="https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Strategy for Migrating to Automated Post-Quantum Cryptography Discovery and Inventory Tools</a>
+            <span>CISA, NSA, NIST (2023)</span>
+          </div>
+        </li>
+        <li class="ref-item">
+          <span class="ref-num tabular-nums">[4]</span>
+          <div>
+            <a class="ref-title" href="https://datatracker.ietf.org/doc/draft-becker-cnsa2-tls-profile/" target="_blank" rel="noopener noreferrer">Internet-Draft Commercial National Security Algorithm (CNSA) Suite 2.0 Profile for TLS 1.3</a>
+            <span>IETF (2026)</span>
+          </div>
+        </li>
+        <li class="ref-item">
+          <span class="ref-num tabular-nums">[5]</span>
+          <div>
+            <a class="ref-title" href="https://datatracker.ietf.org/doc/rfc10024/" target="_blank" rel="noopener noreferrer">RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3</a>
+            <span>IETF</span>
+          </div>
+        </li>
+        <li class="ref-item">
+          <span class="ref-num tabular-nums">[6]</span>
+          <div>
+            <a class="ref-title" href="https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors" target="_blank" rel="noopener noreferrer">Post-quantum questions to ask your vendors: Evaluating third-party readiness for post-quantum cryptography</a>
+            <span>ASD's ACSC, CISA, NSA (2026)</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 文件資訊頁尾 -->
+    <footer class="doc-footer">
+      <div class="footer-col">
+        <h3>目的與政策背景</h3>
+        <p>本文件 (PP-26-4956 | 2026 年 12 月 1.0 版) 係為推動 NSA 之網路安全與超級情報 (SI) 任務而制定，包含識別並傳播針對國家安全系統、戰爭部及國防工業基礎資訊系統威脅之職責，以及制定並發布網路安全規範與緩解措施。各項行動應納入組織整體規劃，以符合第 14412 號行政命令加速 PQC 轉型。</p>
+      </div>
+      <div class="footer-col">
+        <h3>免責聲明</h3>
+        <p>本文件所含資訊與意見係依「現況」提供，不附帶任何明示或暗示之保證或擔保。本文件中以商號、商標、製造商或其他方式提及任何特定商業產品、流程或服務，均不構成或暗示美國政府之背書、推薦或偏好，且本指引不得用於廣告或產品背書用途。</p>
+      </div>
+      <div class="footer-col">
+        <h3>NSA 聯絡方式</h3>
+        <p>網路安全報告意見回饋：<a href="mailto:CybersecurityReports@nsa.gov">CybersecurityReports@nsa.gov</a></p>
+        <p>國防工業基礎諮詢與服務：<a href="mailto:DIB_Defense@cyber.nsa.gov">DIB_Defense@cyber.nsa.gov</a></p>
+        <p>媒體諮詢／新聞台：<span class="tabular-nums">443-634-0721</span>，<a href="mailto:MediaRelations@nsa.gov">MediaRelations@nsa.gov</a></p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- 全站頁尾：版權、授權、資料來源與商標聲明 -->
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="footer-brand-link">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>NSA PQC 行動指南</span>
+        </a>
+        <p class="footer-tagline">NSA 網路安全建議報告 PP-26-4956（2026 年 12 月 1.0 版）的繁體中文互動整理。本頁為非官方整理，非 NSA 官方出版品，不代表美國政府立場。</p>
+        <p class="footer-meta">頁面版本 1.0 · 內容基準日 <span class="tabular-nums">2026-12-01</span></p>
+      </div>
+
+      <nav class="footer-nav" aria-label="頁尾導覽">
+        <h2 class="footer-heading">文件導覽</h2>
+        <ul class="footer-list">
+          <li><a href="#dashboard">轉型儀表板</a></li>
+          <li><a href="#architecture">TLS 1.3 與信任鏈</a></li>
+          <li><a href="#actions">六大立即行動</a></li>
+          <li><a href="#appendix">演算法診斷與附錄</a></li>
+          <li><a href="#resources">參考資源</a></li>
+          <li><a href="#top">回到頁首</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-sources">
+        <h2 class="footer-heading">資料來源</h2>
+        <ul class="footer-list">
+          <li><span>NSA《邁向後量子密碼的立即行動》(PP-26-4956，2026 年 12 月 1.0 版)</span></li>
+          <li>
+            <a href="https://www.cnss.gov/CNSS/issuances/Policies.cfm" target="_blank" rel="noopener noreferrer">CNSS Policy 15: Use of Public Standards for Secure Information Sharing</a>
+          </li>
+          <li>
+            <a href="https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_v2.2.PDF" target="_blank" rel="noopener noreferrer">CNSA 2.0 and Quantum Computing FAQ (NSA)</a>
+          </li>
+          <li>
+            <a href="https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Quantum-Readiness: Migration to Post-Quantum Cryptography (CISA)</a>
+          </li>
+          <li class="footer-note">完整文獻清單請見 <a href="#resources">官方參考資源</a>。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer-bottom">
+      <div class="site-footer-bottom-inner">
+        <p class="footer-credit">© 2026 <a href="https://www.facebook.com/will.fans/" target="_blank" rel="noopener noreferrer">Will 保哥的技術交流中心</a></p>
+        <p class="footer-legal">
+          <a href="./LICENSE">MIT License</a>
+          <span class="footer-dot" aria-hidden="true">·</span>
+          <span>文中提及之產品、公司與服務名稱，其商標及權利均屬各自所有權人所有。</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ========================================================================
+         1. 核心資料模型：六大立即行動、矩陣座標與演算法診斷規則
+         ======================================================================== */
+      const STORAGE_KEY = 'nsa_pqc_checklist_v1';
+
+      const ACTIONS_DATA = [
+        {
+          id: 'act-1',
+          num: 1,
+          shortName: '1) 盤點密碼學位置',
+          title: '盤點目前使用密碼學的位置',
+          color: '#0066FF',
+          matrixX: 90,   // 低複雜度
+          matrixY: 42,   // 極高影響 (Y 越小越靠上方高影響)
+          priorityNote: '優先序 #1：建立目標清單，為所有後續行動提供可視性。',
+          intro: '優先完成識別哪些位置使用了需要替換或強化的演算法。這份清單能為後續每一項行動提供目標列表，並協助優先處理影響範圍最廣的系統 [3]。',
+          footnote: '附註 1：商業國家安全演算法套件 2.0 (CNSA 2.0) 是核准用於國家安全系統 (NSS) 的後量子密碼學 (PQC) 套件。全文提及 PQC 時，CNSA 2.0 即為針對 NSS 的專屬指引 [1], [2]。',
+          tasks: [
+            { id: 't1-1', text: '列舉所有面向網際網路與內部的密碼學使用系統，包含 TLS、IPsec、SSH、PKI／憑證、程式碼簽章、Wi-Fi 及身分憑證。' },
+            { id: 't1-2', text: '記錄每個系統在金鑰建立、簽章與憑證上使用的演算法，特別檢查未獲 CNSA 2.0 或 CNSA 1.0 核准的演算法 (例如 DSA、ECDH 或 ECDSA 使用 P-384 或 P-521 以外的橢圓曲線、EdDSA、已淘汰的 Diffie-Hellman 群組、基於配對的密碼學)。' },
+            { id: 't1-3', text: '標記資料需要長期保護的系統，包含攸關任務核心、面向網際網路或廣泛受其他系統相依的系統。' },
+            { id: 't1-4', text: '製作一份簡易清單，列出產品 (廠牌／型號／修補程式層級)、負責人，以及演算法在營運上的使用位置。' },
+            { id: 't1-5', text: '利用這份清單，優先修復被標記的系統。' }
+          ]
+        },
+        {
+          id: 'act-2',
+          num: 2,
+          shortName: '2) 遷移至 TLS 1.3',
+          title: '將 TLS 服務遷移至採用核准加密設定檔的 TLS 1.3',
+          color: '#00A878',
+          matrixX: 138,
+          matrixY: 32,
+          priorityNote: '優先序 #2：透過設定變更即可立即降低最廣範圍的傳輸風險。',
+          intro: '對許多組織而言，傳輸層安全性 (TLS) 是環境中影響範圍最廣的通訊協定。更新 TLS 伺服器通常只需透過設定變更即可立即降低風險，無須等待大規模重新設計，也無須高度依賴廠商。',
+          footnote: '附註 2：請注意，TLS 1.3 選擇演算法的方式與 TLS 1.2 不同。特別是金鑰建立機制必須單獨設定。',
+          tasks: [
+            { id: 't2-1', text: '從盤點清單中識別所有啟用 TLS 的伺服器與負載平衡器。' },
+            {
+              id: 't2-2',
+              text: '在可行情況下，將其升級並設定為使用 TLS 1.3 [4]，包含以下四項細節：',
+              sub: [
+                '若支援則啟用 PQC 設定；否則設定為最強的核准傳統選項 (CNSA 1.0 核准演算法請參閱附錄)。',
+                '若需要混合式金鑰交換，請依據 IETF RFC 10024 規範進行設定 [5]。',
+                '從加密套件與金鑰交換偏好設定中，移除所有較弱的橢圓曲線與已淘汰的 DH 選項 (例如 IKE 群組 22-24)。',
+                '驗證變更後的伺服器設定並記錄變更內容。'
+              ]
+            },
+            { id: 't2-3', text: '在無法使用 TLS 1.3 的情況下，確保使用 TLS 1.2 並遵循 CNSA 1.0 套件指引。' },
+            { id: 't2-4', text: '記錄無法更新至 TLS 1.3 或 TLS 1.2 的伺服器，並將其納入緩解計畫。' }
+          ]
+        },
+        {
+          id: 'act-3',
+          num: 3,
+          shortName: '3) 建立 PQC CA 信任根',
+          title: '建立 PQC 憑證授權單位與信任根',
+          color: '#6D28D9',
+          matrixX: 224,
+          matrixY: 66,
+          priorityNote: '優先序 #3：奠定處理 PQC 憑證與簽章的基礎架構前置條件。',
+          intro: '要使用 PQC，組織必須具備能處理該密碼學的更新基礎架構。對於未自行管理基礎架構的組織，請與相關供應商洽談更新後的憑證授權單位 (CA) 與信任根。',
+          footnote: '附註 3：在特定情況下，為了支援舊版系統可能需要使用 RSA 2K。',
+          tasks: [
+            { id: 't3-1', text: '建置或更新可處理後量子密碼學 (PQC) 的憑證授權單位 (CA) 與信任根基礎架構。' },
+            { id: 't3-2', text: '若未自行管理基礎架構，與相關供應商洽談並確認更新後的 CA 與信任根支援時程。' },
+            { id: 't3-3', text: '更新基礎架構時，確認根憑證採用 RSA 3K 或 P-384 作為基礎長度 (舊版支援特定情況可能需用 2K)。' }
+          ]
+        },
+        {
+          id: 'act-4',
+          num: 4,
+          shortName: '4) 替換憑證與簽章',
+          title: '替換或重新設定憑證、PKI 與程式碼簽章',
+          color: '#FF5A36',
+          matrixX: 274,
+          matrixY: 56,
+          priorityNote: '優先序 #4：同步涵蓋身分識別、TLS、軟體發佈與信任鏈。',
+          intro: '憑證與簽章是許多系統的共同相依項目。更新它們能同時涵蓋身分識別、TLS、軟體發佈與信任鏈。',
+          footnote: '',
+          tasks: [
+            { id: 't4-1', text: '檢視所有使用中的 X.509 憑證、憑證授權單位、信任鏈、ICAM 身分識別及其他憑證。' },
+            { id: 't4-2', text: '隨著新硬體支援，將依賴已淘汰演算法的憑證，替換或重新簽發為核准演算法與 PQC 演算法。' },
+            { id: 't4-3', text: '使用新演算法重新簽署軟體、韌體與更新套件；並安裝外部廠商提供的必要套件，以確保系統能識別未來以新憑證簽署的更新。' },
+            { id: 't4-4', text: '更新設定，移除對舊憑證鏈或信任錨點的參照。' },
+            { id: 't4-5', text: '追蹤各個憑證或簽章流程的負責團隊，確保續約與未來更新保持一致。' },
+            { id: 't4-6', text: '將任何無法更新的憑證納入緩解計畫。' }
+          ]
+        },
+        {
+          id: 'act-5',
+          num: 5,
+          shortName: '5) 更新軟體與韌體',
+          title: '更新與升級軟體及韌體以啟用 PQC',
+          color: '#F59E0B',
+          matrixX: 252,
+          matrixY: 118,
+          priorityNote: '優先序 #5：以最少工程投入解鎖廠商既有的 PQC 功能。',
+          intro: '許多立即實作項目都取決於廠商或產品更新中已提供的功能。套用這些更新只需極少的工程投入，即可解鎖 TLS、IPsec、憑證與程式碼簽章的變更。',
+          footnote: '',
+          tasks: [
+            { id: 't5-1', text: '針對每項產品，若有可用更新，請更新軟體或韌體以啟用 PQC；對於尚無可用更新的產品，聯繫廠商評估 PQC 準備度以協助採購與緩解決策 [6]。' },
+            { id: 't5-2', text: '優先更新廣泛部署的產品、面向網際網路的系統以及共用基礎架構。' },
+            { id: 't5-3', text: '在可行情況下，於部署至正式環境前，先在測試環境中套用更新。' },
+            { id: 't5-4', text: '升級後，將產品設定為僅使用核准的密碼學設定檔。切勿保留非 PQC 的預設值。' },
+            { id: 't5-5', text: '將無法升級的產品記錄為風險，並上報納入緩解計畫。' }
+          ]
+        },
+        {
+          id: 'act-6',
+          num: 6,
+          shortName: '6) 隔離與弱密碼偵測',
+          title: '分類無法升級的系統並新增殘留弱密碼即時偵測',
+          color: '#E11D48',
+          matrixX: 320,
+          matrixY: 146,
+          priorityNote: '優先序 #6：圍堵無法立即修復的遺留系統並持續監控殘留弱密碼。',
+          intro: '部分系統無法立即修復。團隊仍可透過隔離這些系統，並監控即時流量中殘留的弱演算法來持續推進工作。',
+          footnote: '',
+          tasks: [
+            { id: 't6-1', text: '識別盤點清單中目前無法妥善設定或升級的任何剩餘系統。' },
+            { id: 't6-2', text: '從使用率最高、影響最大的系統開始，建立簡易緩解計畫 (包含產品、受影響演算法、任務關鍵性及建議後續路徑，例如 POA&M 或硬體汰換；過渡期可更新至 CNSA 1.0)。' },
+            { id: 't6-3', text: '在所有可行之處套用隔離措施，例如將系統進行網路分段或限制流量路徑。' },
+            { id: 't6-4', text: '部署經過調校的即時流量偵測機制，以識別仍在使用的弱密碼或舊版密碼學。' },
+            { id: 't6-5', text: '利用偵測結果推動後續修復，並驗證變更是否達到預期效果。' },
+            { id: 't6-6', text: '利用盤點清單與緩解計畫來排定未來升級的優先順序。' }
+          ]
+        }
+      ];
+
+      const ALGO_DIAGNOSTICS = {
+        'ML-KEM-1024': {
+          status: 'ok',
+          title: 'CNSA 2.0 核准 (目標後量子標準)',
+          desc: '符合 FIPS PUB 203 規範，核准用於所有機密等級的金鑰建立。若於 TLS 1.3 環境需混合金鑰交換，請依 IETF RFC 10024 設定。'
+        },
+        'ML-DSA-87': {
+          status: 'ok',
+          title: 'CNSA 2.0 核准 (目標後量子標準)',
+          desc: '符合 FIPS PUB 204 規範，核准用於所有機密等級與任何使用情境之數位簽章，包含韌體與軟體簽章。'
+        },
+        'AES-256': {
+          status: 'ok',
+          title: 'CNSA 2.0 與 CNSA 1.0 共同核准',
+          desc: '符合 FIPS PUB 197 規範，256 位元金鑰於所有機密等級皆受核准，無須替換，請確認設定檔已強制鎖定 256 位元。'
+        },
+        'LMS SHA-256/192': {
+          status: 'ok',
+          title: 'CNSA 2.0 特定應用核准',
+          desc: '符合 NIST SP 800-208 規範，核准用於韌體與軟體數位簽章，且 LMS SHA-256/192 為 NSA 建議使用參數。'
+        },
+        'SHA3-512': {
+          status: 'ok',
+          title: 'CNSA 2.0 特定應用核准 (限內部硬體)',
+          desc: '符合 FIPS PUB 202 規範，僅允許用於內部硬體功能 (例如開機完整性檢查)。一般雜湊用途請使用 SHA-384 或 SHA-512。'
+        },
+        'SHA-384': {
+          status: 'ok',
+          title: 'CNSA 2.0 與 CNSA 1.0 共同核准',
+          desc: '符合 FIPS PUB 180-4 規範，於所有機密等級皆核准作為通用安全雜湊演算法。'
+        },
+        'ECDH P-384': {
+          status: 'warn',
+          title: 'CNSA 1.0 過渡核准 (尚未具備後量子抗性)',
+          desc: '符合 NIST SP 800-56A，可作為無法立即啟用 PQC 時的過渡期設定。長期目標應規劃升級至 ML-KEM-1024 或 RFC 10024 混合金鑰交換。'
+        },
+        'RSA 3072': {
+          status: 'warn',
+          title: 'CNSA 1.0 過渡核准 (建議作為信任根過渡基礎)',
+          desc: '符合 CNSA 1.0 至少 3072 位元模數要求，且適用於更新 CA 基礎架構時的根憑證基礎長度。後續應隨硬體與軟體支援轉移至 ML-KEM-1024 / ML-DSA-87。'
+        },
+        'RSA 2048': {
+          status: 'danger',
+          title: '未達 CNSA 1.0／2.0 標準 (需汰換或納入緩解)',
+          desc: '低於 CNSA 1.0 要求的 3072 位元最低模數。僅在特定舊版系統支援情境下暫時允許用於根憑證，應優先排入替換與升級計畫。'
+        },
+        'ECDSA P-256': {
+          status: 'danger',
+          title: '未獲 CNSA 1.0／2.0 核准 (需立即盤點替換)',
+          desc: '報告明確指出 P-384 或 P-521 以外的橢圓曲線未獲核准。請先升級至 P-384 過渡，並規劃遷移至 ML-DSA-87。'
+        },
+        'DSA': {
+          status: 'danger',
+          title: '未獲核准之舊版演算法 (高優先級汰換)',
+          desc: 'DSA 未獲 CNSA 1.0 或 2.0 核准。請於行動 1 盤點標記，並儘速替換為 ML-DSA-87 或過渡期 ECDSA P-384。'
+        },
+        'EdDSA': {
+          status: 'danger',
+          title: '未獲 CNSA 1.0／2.0 核准 (需替換)',
+          desc: 'EdDSA 未列入 CNSA 核准清單。針對國家安全系統與遵循 NSA 指引之環境，應替換為 ML-DSA-87 或過渡期 ECDSA P-384。'
+        },
+        'DH IKE Group 22-24': {
+          status: 'danger',
+          title: '已淘汰的 Diffie-Hellman 群組 (立即移除)',
+          desc: '報告明確要求於 TLS 與金鑰交換偏好設定中移除已淘汰的 DH 選項 (如 IKE 群組 22-24)。請改用 ML-KEM-1024 或至少 3072 位元之核准群組。'
+        },
+        'SHA-256': {
+          status: 'danger',
+          title: '未達 CNSA 通用雜湊強度要求 (建議升級)',
+          desc: 'CNSA 1.0 與 2.0 通用雜湊均要求使用 SHA-384 或 SHA-512 (僅 LMS 簽章特例建議使用 LMS SHA-256/192)。請將一般雜湊設定升級至 SHA-384 以上。'
+        }
+      };
+
+      /* ========================================================================
+         2. 狀態管理 (localStorage 讀寫)
+         ======================================================================== */
+      let checkedState = {};
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) checkedState = JSON.parse(saved);
+      } catch (e) {
+        checkedState = {};
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState));
+        } catch (e) {
+          // 略過無痕模式寫入限制
+        }
+      }
+
+      /* ========================================================================
+         3. 渲染六大行動互動清單
+         ======================================================================== */
+      const actionsContainer = document.getElementById('actionsContainer');
+
+      function renderActions() {
+        actionsContainer.innerHTML = '';
+        ACTIONS_DATA.forEach((act, idx) => {
+          const card = document.createElement('article');
+          card.className = 'action-card' + (idx === 0 ? ' open' : '');
+          card.id = act.id;
+          card.style.setProperty('--act-color', act.color);
+          card.dataset.actionId = act.id;
+
+          const tasksHtml = act.tasks.map(t => {
+            const isChecked = !!checkedState[t.id];
+            const subHtml = t.sub
+              ? `<ul class="check-sublist">${t.sub.map(s => `<li>${s}</li>`).join('')}</ul>`
+              : '';
+            return `
+              <li>
+                <label class="check-item ${isChecked ? 'checked' : ''}">
+                  <input type="checkbox" data-task-id="${t.id}" ${isChecked ? 'checked' : ''}>
+                  <span class="check-text">${t.text}${subHtml}</span>
+                </label>
+              </li>
+            `;
+          }).join('');
+
+          const footnoteHtml = act.footnote
+            ? `<div class="footnote-box">${act.footnote}</div>`
+            : '';
+
+          card.innerHTML = `
+            <button type="button" class="action-header" aria-expanded="${idx === 0 ? 'true' : 'false'}">
+              <div class="action-header-left">
+                <span class="action-num tabular-nums">${act.num}</span>
+                <span class="action-title">${act.title}</span>
+              </div>
+              <div class="action-header-right">
+                <span class="action-progress-text tabular-nums" data-progress-for="${act.id}">0 / ${act.tasks.length}</span>
+                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </div>
+            </button>
+            <div class="action-body">
+              <p class="action-intro">${act.intro}</p>
+              <ul class="checklist">${tasksHtml}</ul>
+              ${footnoteHtml}
+            </div>
+          `;
+
+          // 展開／收合事件
+          const headerBtn = card.querySelector('.action-header');
+          headerBtn.addEventListener('click', () => {
+            const isOpen = card.classList.toggle('open');
+            headerBtn.setAttribute('aria-expanded', String(isOpen));
+          });
+
+          // 核取方塊事件
+          card.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+            cb.addEventListener('change', (e) => {
+              const tid = e.target.dataset.taskId;
+              checkedState[tid] = e.target.checked;
+              e.target.closest('.check-item').classList.toggle('checked', e.target.checked);
+              saveState();
+              updateDashboard();
+              applyActionFilter(currentFilter);
+            });
+          });
+
+          actionsContainer.appendChild(card);
+        });
+      }
+
+      /* ========================================================================
+         4. 渲染與更新儀表板 (Donut + Bars + Matrix)
+         ======================================================================== */
+      const barListEl = document.getElementById('actionBarList');
+      const donutProgress = document.getElementById('donutProgress');
+      const donutPctText = document.getElementById('donutPctText');
+      const donutHeaderRatio = document.getElementById('donutHeaderRatio');
+      const statCompletedActions = document.getElementById('statCompletedActions');
+      const statRemainingTasks = document.getElementById('statRemainingTasks');
+      const DONUT_CIRCUMFERENCE = 2 * Math.PI * 72; // 452.389
+
+      function initBars() {
+        barListEl.innerHTML = '';
+        ACTIONS_DATA.forEach(act => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'bar-item';
+          btn.innerHTML = `
+            <div class="bar-head">
+              <span class="bar-name">${act.shortName}</span>
+              <span class="bar-count tabular-nums" id="barCount-${act.id}">0%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" id="barFill-${act.id}" style="background-color: ${act.color};"></div>
+            </div>
+          `;
+          btn.addEventListener('click', () => jumpToAction(act.id));
+          barListEl.appendChild(btn);
+        });
+      }
+
+      function jumpToAction(actionId) {
+        // 若目前篩選隱藏了該卡片，先切回全部步驟
+        if (currentFilter !== 'all') {
+          setFilter('all');
+        }
+        const target = document.getElementById(actionId);
+        if (target) {
+          target.classList.add('open');
+          target.querySelector('.action-header').setAttribute('aria-expanded', 'true');
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+
+      function updateDashboard() {
+        let totalTasks = 0;
+        let doneTasks = 0;
+        let completedActionsCount = 0;
+
+        ACTIONS_DATA.forEach(act => {
+          const actTotal = act.tasks.length;
+          const actDone = act.tasks.filter(t => !!checkedState[t.id]).length;
+          totalTasks += actTotal;
+          doneTasks += actDone;
+          if (actDone === actTotal && actTotal > 0) completedActionsCount++;
+
+          const pct = Math.round((actDone / actTotal) * 100);
+          const barFill = document.getElementById(`barFill-${act.id}`);
+          const barCount = document.getElementById(`barCount-${act.id}`);
+          const cardProgress = document.querySelector(`[data-progress-for="${act.id}"]`);
+
+          if (barFill) barFill.style.width = `${pct}%`;
+          if (barCount) barCount.textContent = `${pct}% (${actDone}/${actTotal})`;
+          if (cardProgress) cardProgress.textContent = `${actDone} / ${actTotal}`;
+        });
+
+        const totalPct = totalTasks > 0 ? Math.round((doneTasks / totalTasks) * 100) : 0;
+        const offset = DONUT_CIRCUMFERENCE * (1 - totalPct / 100);
+
+        donutProgress.style.strokeDashoffset = offset.toFixed(2);
+        donutPctText.textContent = `${totalPct}%`;
+        donutHeaderRatio.textContent = `${doneTasks} / ${totalTasks}`;
+        statCompletedActions.textContent = `${completedActionsCount} / ${ACTIONS_DATA.length}`;
+        statRemainingTasks.textContent = `${totalTasks - doneTasks}`;
+      }
+
+      // 繪製影響範圍 vs 實作複雜度互動矩陣氣泡
+      function initMatrix() {
+        const g = document.getElementById('matrixBubbles');
+        const tooltip = document.getElementById('matrixTooltip');
+        const container = document.getElementById('matrixContainer');
+        g.innerHTML = '';
+
+        ACTIONS_DATA.forEach(act => {
+          const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+          group.setAttribute('class', 'matrix-bubble');
+          group.setAttribute('tabindex', '0');
+          group.setAttribute('role', 'button');
+          group.setAttribute('aria-label', `${act.shortName}：${act.priorityNote}`);
+
+          const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+          circle.setAttribute('cx', act.matrixX);
+          circle.setAttribute('cy', act.matrixY);
+          circle.setAttribute('r', '17');
+          circle.setAttribute('fill', act.color);
+          circle.setAttribute('fill-opacity', '0.92');
+          circle.setAttribute('stroke', '#FFFFFF');
+          circle.setAttribute('stroke-width', '2.5');
+
+          const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+          text.setAttribute('x', act.matrixX);
+          text.setAttribute('y', act.matrixY + 5);
+          text.setAttribute('text-anchor', 'middle');
+          text.setAttribute('font-size', '13');
+          text.setAttribute('font-weight', '800');
+          text.setAttribute('fill', '#FFFFFF');
+          text.textContent = act.num;
+
+          group.appendChild(circle);
+          group.appendChild(text);
+
+          const showTip = () => {
+            tooltip.innerHTML = `<strong>${act.shortName}</strong><br>${act.priorityNote}`;
+            const leftPct = (act.matrixX / 380) * 100;
+            const topPct = (act.matrixY / 245) * 100;
+            tooltip.style.left = leftPct > 55 ? `${Math.max(4, leftPct - 48)}%` : `${Math.min(52, leftPct + 6)}%`;
+            tooltip.style.top = topPct > 60 ? `${topPct - 32}%` : `${topPct + 8}%`;
+            tooltip.classList.add('visible');
+          };
+
+          const hideTip = () => tooltip.classList.remove('visible');
+
+          group.addEventListener('mouseenter', showTip);
+          group.addEventListener('focus', showTip);
+          group.addEventListener('mouseleave', hideTip);
+          group.addEventListener('blur', hideTip);
+          group.addEventListener('click', () => jumpToAction(act.id));
+          group.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              jumpToAction(act.id);
+            }
+          });
+
+          g.appendChild(group);
+        });
+
+        container.addEventListener('mouseleave', () => tooltip.classList.remove('visible'));
+      }
+
+      /* ========================================================================
+         5. 互動切換：架構流向模式、清單篩選、附錄檢視、演算法診斷
+         ======================================================================== */
+      // 架構流向模式切換 (CNSA 2.0 vs CNSA 1.0)
+      const archButtons = document.querySelectorAll('[data-arch-mode]');
+      const archNode1Algo = document.getElementById('archNode1Algo');
+      const archNode2Sub = document.getElementById('archNode2Sub');
+      const archNode2Spec = document.getElementById('archNode2Spec');
+      const archNode2Algo = document.getElementById('archNode2Algo');
+      const archNode3Algo = document.getElementById('archNode3Algo');
+      const archNode4Algo = document.getElementById('archNode4Algo');
+      const archModeSummary = document.getElementById('archModeSummary');
+
+      archButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          archButtons.forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+
+          if (btn.dataset.archMode === 'cnsa2') {
+            archNode1Algo.textContent = '篩選非 CNSA 2.0';
+            archNode2Sub.textContent = '混合金鑰交換';
+            archNode2Spec.textContent = 'IETF RFC 10024';
+            archNode2Algo.textContent = 'ML-KEM-1024';
+            archNode3Algo.textContent = 'RSA 3K / P-384';
+            archNode4Algo.textContent = 'ML-DSA-87 / LMS';
+            archModeSummary.innerHTML = `
+              <span><strong>目前檢視：CNSA 2.0 目標模式</strong> (對稱加密 AES-256、金鑰建立 ML-KEM-1024、數位簽章 ML-DSA-87、雜湊 SHA-384/512)</span>
+              <span style="color: var(--c-act-2); font-weight: 700;">核准用於國家安全系統 (NSS) 後量子標準</span>
+            `;
+          } else {
+            archNode1Algo.textContent = '篩選非 CNSA 1.0';
+            archNode2Sub.textContent = '最強核准傳統選項';
+            archNode2Spec.textContent = 'TLS 1.3 或 TLS 1.2';
+            archNode2Algo.textContent = 'ECDH P-384 / DH 3K';
+            archNode3Algo.textContent = 'RSA 3K / P-384';
+            archNode4Algo.textContent = 'ECDSA P-384 / RSA 3K';
+            archModeSummary.innerHTML = `
+              <span><strong>目前檢視：CNSA 1.0 過渡模式</strong> (適用於尚無法啟用 PQC 之系統：AES-256、ECDH/ECDSA P-384、RSA/DH 至少 3072 位元、SHA-384)</span>
+              <span style="color: var(--c-act-5); font-weight: 700;">短期過渡緩解方案</span>
+            `;
+          }
+        });
+      });
+
+      // 清單篩選
+      let currentFilter = 'all';
+      const filterButtons = document.querySelectorAll('[data-filter]');
+
+      function setFilter(filter) {
+        currentFilter = filter;
+        filterButtons.forEach(b => {
+          const isMatch = b.dataset.filter === filter;
+          b.classList.toggle('active', isMatch);
+          b.setAttribute('aria-selected', String(isMatch));
+        });
+        applyActionFilter(filter);
+      }
+
+      function applyActionFilter(filter) {
+        ACTIONS_DATA.forEach(act => {
+          const card = document.getElementById(act.id);
+          const done = act.tasks.filter(t => !!checkedState[t.id]).length;
+          const isCompleted = done === act.tasks.length;
+          let shouldHide = false;
+          if (filter === 'completed' && !isCompleted) shouldHide = true;
+          if (filter === 'incomplete' && isCompleted) shouldHide = true;
+          card.classList.toggle('hidden-by-filter', shouldHide);
+        });
+      }
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => setFilter(btn.dataset.filter));
+      });
+
+      // 演算法合規診斷器
+      const algoSelect = document.getElementById('algoSelect');
+      const diagResult = document.getElementById('diagResult');
+      const diagStatusTitle = document.getElementById('diagStatusTitle');
+      const diagStatusDesc = document.getElementById('diagStatusDesc');
+
+      function updateDiagnostic() {
+        const info = ALGO_DIAGNOSTICS[algoSelect.value];
+        if (!info) return;
+        diagResult.className = 'diag-result' + (info.status === 'warn' ? ' status-warn' : info.status === 'danger' ? ' status-danger' : '');
+        diagStatusTitle.textContent = info.title;
+        diagStatusDesc.textContent = info.desc;
+      }
+
+      algoSelect.addEventListener('change', updateDiagnostic);
+
+      // 附錄表格檢視切換
+      const tableButtons = document.querySelectorAll('[data-table-view]');
+      const tablesGrid = document.getElementById('tablesGrid');
+      const tableCnsa2 = document.getElementById('tableCnsa2');
+      const tableCnsa1 = document.getElementById('tableCnsa1');
+
+      tableButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          tableButtons.forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+
+          const view = btn.dataset.tableView;
+          tablesGrid.classList.toggle('side-by-side', view === 'both');
+          tableCnsa2.classList.toggle('hidden', view === 'cnsa1');
+          tableCnsa1.classList.toggle('hidden', view === 'cnsa2');
+        });
+      });
+
+      /* ========================================================================
+         6. 列印、無彈窗兩段式重設、導覽列捲動與進場動畫
+         ======================================================================== */
+      document.getElementById('btnPrint').addEventListener('click', () => {
+        window.print();
+      });
+
+      // 重設勾選 (不使用 confirm()，改採按鈕內嵌二次確認)
+      const btnReset = document.getElementById('btnReset');
+      let resetTimer = null;
+
+      btnReset.addEventListener('click', () => {
+        if (!btnReset.classList.contains('confirming')) {
+          btnReset.classList.add('confirming');
+          btnReset.textContent = '再次點擊確認重設';
+          resetTimer = setTimeout(() => {
+            btnReset.classList.remove('confirming');
+            btnReset.textContent = '重設勾選';
+          }, 3200);
+        } else {
+          clearTimeout(resetTimer);
+          btnReset.classList.remove('confirming');
+          btnReset.textContent = '重設勾選';
+          checkedState = {};
+          saveState();
+          renderActions();
+          updateDashboard();
+          applyActionFilter(currentFilter);
+        }
+      });
+
+      // 頂部導覽列毛玻璃捲動狀態
+      const topbar = document.getElementById('topbar');
+      window.addEventListener('scroll', () => {
+        topbar.classList.toggle('scrolled', window.scrollY > 12);
+      }, { passive: true });
+
+      // IntersectionObserver 進場動畫
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach(el => observer.observe(el));
+      } else {
+        reveals.forEach(el => el.classList.add('visible'));
+      }
+
+      // 初始化執行
+      renderActions();
+      initBars();
+      initMatrix();
+      updateDashboard();
+      updateDiagnostic();
+    })();
+  </script>
+</body>
+</html>

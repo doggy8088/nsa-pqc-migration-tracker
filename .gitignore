@@ -1,0 +1,4 @@
+# 產圖暫存與原始輸出（不發佈）
+output/
+tmp/
+.DS_Store
